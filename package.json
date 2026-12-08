@@ -1,0 +1,31 @@
+{
+  "name": "live-transcribe",
+  "version": "1.0.0",
+  "description": "Real-time Hindi + English (code-mixed) speech to text with a transcription history dashboard",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n server,client \"node --watch --env-file-if-exists=.env server/index.js\" \"vite client\"",
+    "build": "vite build client",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "test": "node --env-file-if-exists=.env --test --test-concurrency=1 test/*.test.js",
+    "test:live": "node --env-file-if-exists=.env --test --test-concurrency=1 test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.13.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.7"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}
