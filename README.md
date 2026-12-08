@@ -1,5 +1,7 @@
 # Live Transcribe
 
+**Live demo:** https://live-transcribe-fifn.onrender.com (free Render instance: the first visit after a quiet spell can take about 50 seconds to wake up; allow microphone access when asked)
+
 Real-time speech to text for **Hindi, English, or both mixed in one sentence**. The words appear on screen while you speak, and the saved text keeps each word in its own script:
 
 > कल मेरी **meeting** है सुबह 10:00 बजे। तो **please** मुझे **remind** कर देना और **presentation** भी **ready** रखना।
